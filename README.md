@@ -30,8 +30,8 @@ Diberikan sebuah variabel `numbers` bertipe **string** yang berisi kumpulan angk
    - Semisal kita memiliki angka `3` maka akan rubah menjadi `#` ( karena 3 angka ganjil ) sebanyak 3 kali `###`
 4. Jika hasil penjumlahan angka dengan angka sebelumnya adalah 5 keatas, maka tambahkan symbol `$` di akhir baris tersebut.
    - Contoh `3214`, pada baris dengan angka `2` hasil penjumlahan dengan angka sebelumnya adalah 5 ( 2 + 3) maka di baris tersebut akan ditambahkan symbol `$`
-   - Jika tidak ada angka sebelum angka di baris tersebut maka proses ini tidak akan dijalankan.
-5. Jika isi dari variable `numbers` bukanlah sebuah `angka` maka tampilkan: `Input bukanlah angka`
+   - Jika tidak ada angka sebelum angka di baris tersebut maka proses ini tidak akan dijalankan.Input bukanlah angka
+5. Jika isi dari variable `numbers` bukanlah sebuah `angka` maka tampilkan: ``
 
 ### Examples
 
